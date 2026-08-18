@@ -29,7 +29,7 @@ A Java program that simulates basic banking operations such as deposit, withdraw
 
 ## GitHub Repository
 
-https://github.com/YOUR-USERNAME/CodeOrbit-Java-Internship-Harika
+https://github.com/harikasettipalli/CodeOrbit-Java-Internship-Harika
 
 ## Author
 Harika Royal
